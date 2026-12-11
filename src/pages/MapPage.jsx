@@ -115,10 +115,10 @@ const MapPage = () => {
           <p className='mt-1 text-xs text-slate-500'>
             가까운 순 <b className='text-rose-600'>{filtered.length}</b>곳 표시
           </p>
-          <div className='mt-3 rounded-xl bg-rose-50 px-3 py-2 text-xs leading-relaxed text-rose-700'>
+          {/* <div className='mt-3 rounded-xl bg-rose-50 px-3 py-2 text-xs leading-relaxed text-rose-700'>
             생명이 위급하면 바로 <a href='tel:119' className='font-bold underline'>119</a>에 전화하세요.
             병상 정보는 병원이 입력한 값이라 실제와 다를 수 있어요.
-          </div>
+          </div> */}
         </div>
         <div className='flex gap-2 border-b border-slate-100 px-5 py-3'>
           <input type='text'
